@@ -3,7 +3,7 @@ import type { PageLink } from '@nuxt/ui'
 import type { ContentNavigationItem } from '@nuxt/content'
 
 const { data: navigation } = await useAsyncData(`docs-mcli-navigation`, () => {
-  return queryCollectionNavigation('docsMcli').where('published', '=', true).order('index', 'ASC')
+  return queryCollectionNavigation('docsMcli').where('published', '=', true)
 })
 
 if (!navigation.value) {
@@ -50,6 +50,17 @@ setCNI(navigation.value[0]!.children![0]!.children!)
     />
 
     <UPageLinks title="外部链接" :links />
+
+    <div
+      class="border border-primary/40 rounded-md bg-accented/40 px-3 py-2 space-y-1 hover:bg-accented transition"
+    >
+      <p class="text-sm">
+        代码 <span class="text-primary-400 font-semibold font-mono">MIT License</span>
+      </p>
+      <p class="text-sm">
+        文档 <span class="text-primary-400 font-semibold font-mono">CC BY-NC</span>
+      </p>
+    </div>
   </UPageAside>
 </template>
 

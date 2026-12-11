@@ -12,9 +12,9 @@ const { data: page } = await useAsyncData(route.path, () => {
 })
 
 const { data: surround } = await useAsyncData(`${route.path}-surround`, () => {
-  return queryCollectionItemSurroundings('docsMcfpp', route.path, { fields: ['description'] })
-    .where('published', '=', true)
-    .order('index', 'ASC')
+  return queryCollectionItemSurroundings('docsMcfpp', route.path, {
+    fields: ['description'],
+  }).where('published', '=', true)
 })
 
 if (!page.value) {

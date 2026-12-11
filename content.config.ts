@@ -36,7 +36,6 @@ export default defineContentConfig({
           })
           .optional(),
         sitemap: defineSitemapSchema(),
-        index: z.number(),
         published: z.boolean().default(true),
         publishedDate: z.date(),
         modifiedDate: z.date(),
@@ -54,7 +53,6 @@ export default defineContentConfig({
           })
           .optional(),
         sitemap: defineSitemapSchema(),
-        index: z.number(),
         published: z.boolean().default(true),
         publishedDate: z.date(),
         modifiedDate: z.date(),
@@ -72,7 +70,6 @@ export default defineContentConfig({
           })
           .optional(),
         sitemap: defineSitemapSchema(),
-        index: z.number(),
         published: z.boolean().default(true),
         publishedDate: z.date(),
         modifiedDate: z.date(),

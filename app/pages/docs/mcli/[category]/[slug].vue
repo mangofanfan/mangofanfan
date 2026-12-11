@@ -14,9 +14,7 @@ const { data: page } = await useAsyncData(route.path, () => {
 const { data: surround } = await useAsyncData(`${route.path}-surround`, () => {
   return queryCollectionItemSurroundings('docsMcli', route.path, {
     fields: ['description'],
-  })
-    .where('published', '=', true)
-    .order('index', 'ASC')
+  }).where('published', '=', true)
 })
 
 if (!page.value) {

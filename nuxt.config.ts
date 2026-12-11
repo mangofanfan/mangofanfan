@@ -33,7 +33,6 @@ export default defineNuxtConfig({
     'nuxt-shiki',
     'nuxt-ai-ready',
     'nuxt-seo-utils',
-    '@nuxt/fonts',
     'nuxt-security',
     '@nuxthub/core',
   ],
@@ -66,13 +65,6 @@ export default defineNuxtConfig({
   },
 
   css: ['~/assets/css/main.css'],
-
-  fonts: {
-    families: [
-      { name: 'Noto Sans SC Variable', provider: 'npm' },
-      { name: 'Noto Serif SC Variable', provider: 'npm' },
-    ],
-  },
 
   image: {
     provider: process.env.NODE_ENV === 'production' ? 'cloudflare' : 'ipx',

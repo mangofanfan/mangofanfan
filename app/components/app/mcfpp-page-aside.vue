@@ -3,13 +3,11 @@ import type { PageLink } from '@nuxt/ui'
 import type { ContentNavigationItem } from '@nuxt/content'
 
 const { data: navigation1 } = await useAsyncData(`docs-mcfpp-navigation`, () => {
-  return queryCollectionNavigation('docsMcfpp').where('published', '=', true).order('index', 'ASC')
+  return queryCollectionNavigation('docsMcfpp').where('published', '=', true)
 })
 
 const { data: navigation2 } = await useAsyncData(`docs-mcfpp-vscode-extension-navigation`, () => {
-  return queryCollectionNavigation('docsMcfppVscodeExtension')
-    .where('published', '=', true)
-    .order('index', 'ASC')
+  return queryCollectionNavigation('docsMcfppVscodeExtension').where('published', '=', true)
 })
 
 if (!navigation1.value) {
